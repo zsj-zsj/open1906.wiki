@@ -1,4 +1,4 @@
-Welcome to the open1906 wiki!
+## _**欢迎来到API接口文档**_
 ### 获取access_token GET方式 接口/getAccessToken
 参数 | 值
 -|-
