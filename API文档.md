@@ -4,7 +4,6 @@
 -|-
 app_id | appid
 secret | secret
-#### **注册成功 获取 appid和secret**
 #### _调用接口成功返回_
 ```
 {
